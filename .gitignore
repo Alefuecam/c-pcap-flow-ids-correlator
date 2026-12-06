@@ -1,0 +1,91 @@
+
+# ==========================================
+# Compiled C files and executables
+# ==========================================
+*.o
+*.obj
+*.out
+*.exe
+*.a
+*.so
+*.so.*
+*.d
+/analyzer
+
+# ==========================================
+# Build and debugging artifacts
+# ==========================================
+build/
+bin/
+obj/
+core
+core.*
+*.core
+*.gcda
+*.gcno
+*.gcov
+vgcore.*
+
+# ==========================================
+# Network captures - potentially sensitive
+# ==========================================
+*.pcap
+*.pcapng
+*.cap
+*.pcap.gz
+*.pcapng.gz
+*.cap.gz
+
+# ==========================================
+# Suricata output and security logs
+# ==========================================
+suricata-out/
+suricata-local-out/
+suricata-logs/
+logs/
+eve.json*
+*.log
+*.log.*
+fast.log*
+stats.log*
+
+# ==========================================
+# Generated reports and private data
+# ==========================================
+reports/
+output/
+private/
+*.csv
+*.jsonl
+*.ndjson
+
+# ==========================================
+# Credentials and sensitive configuration
+# ==========================================
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+secrets/
+credentials/
+
+# ==========================================
+# IDE and editor files
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+
+# ==========================================
+# Operating system files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
